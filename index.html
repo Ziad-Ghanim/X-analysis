@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Analysis Toolkit</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            color: #2c3e50;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #3498db;
+            font-size: 24px;
+            margin-top: 30px;
+            margin-bottom: 10px;
+        }
+        h3 {
+            color: #2c3e50;
+            font-size: 20px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        p {
+            line-height: 1.6;
+            color: #7f8c8d;
+        }
+        .tool-section {
+            margin-bottom: 30px;
+        }
+        .tool-button {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+        }
+        .tool-button:hover {
+            background-color: #2980b9;
+        }
+        .api-instructions {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            margin-top: 10px;
+        }
+        .api-instructions ol {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .api-instructions li {
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        .api-instructions a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        .api-instructions a:hover {
+            text-decoration: underline;
+        }
+        .note {
+            color: #e74c3c;
+            font-style: italic;
+        }
+        ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            color: #7f8c8d;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Website Analysis Toolkit</h1>
+        <p>
+            Welcome to the Website Analysis Toolkit! This collection of 18 Python scripts helps you analyze various aspects of websites, such as page speed, internal/external links, search engine results, keyword extraction, and more. Each tool runs independently with a user-friendly PyQt6 interface and allows you to save reports in five formats: TXT, PDF, JSON, CSV, and Excel.
+        </p>
+
+        <div class="tool-section">
+            <h2>All Tools Overview</h2>
+            <p>
+                Below is a list of all 18 tools included in this toolkit, each designed to help you analyze a specific aspect of a website:
+            </p>
+            <ul>
+                <li>
+                    <strong>API Tester (<code>api_tester.py</code>):</strong> Tests API endpoints for functionality and performance, ensuring your APIs are working as expected.
+                    <a href="python:api_tester.py" class="tool-button">Launch API Tester</a>
+                </li>
+                <li>
+                    <strong>Bing SERP Analyzer (<code>bing_serp.py</code>):</strong> Fetches search engine results from Bing for a given query, helping you analyze Bing search rankings.
+                    <a href="python:bing_serp.py" class="tool-button">Launch Bing SERP Analyzer</a>
+                </li>
+                <li>
+                    <strong>Crawability Test (<code>Crawability_Test.py</code>):</strong> Checks if a website is crawlable by search engine bots, identifying potential indexing issues.
+                    <a href="python:Crawability_Test.py" class="tool-button">Launch Crawability Test</a>
+                </li>
+                <li>
+                    <strong>Headers Analyzer (<code>headers_analyzer.py</code>):</strong> Analyzes HTTP headers of a website to ensure proper configuration for security and performance.
+                    <a href="python:headers_analyzer.py" class="tool-button">Launch Headers Analyzer</a>
+                </li>
+                <li>
+                    <strong>High-Quality Backlinks (<code>high_quality_backlinks.py</code>):</strong> Identifies high-quality backlinks pointing to a website, useful for SEO analysis.
+                    <a href="python:high_quality_backlinks.py" class="tool-button">Launch High-Quality Backlinks</a>
+                </li>
+                <li>
+                    <strong>Image Extractor (<code>image_extractor.py</code>):</strong> Extracts images from a website and analyzes them for SEO, such as checking for missing alt text.
+                    <a href="python:image_extractor.py" class="tool-button">Launch Image Extractor</a>
+                </li>
+                <li>
+                    <strong>Indexed Pages (<code>indexed_pages.py</code>):</strong> Checks the number of pages indexed by search engines, helping you identify indexing issues.
+                    <a href="python:indexed_pages.py" class="tool-button">Launch Indexed Pages</a>
+                </li>
+                <li>
+                    <strong>Internal/External Links Analyzer (<code>links_analyzer.py</code>):</strong> Extracts and analyzes internal or external links from a website, displaying them in a clickable table.
+                    <a href="python:links_analyzer.py" class="tool-button">Launch Links Analyzer</a>
+                </li>
+                <li>
+                    <strong>Meta Tags Analyzer (<code>meta_tags_analyzer.py</code>):</strong> Extracts and analyzes meta tags from a webpage, ensuring they are optimized for SEO.
+                    <a href="python:meta_tags_analyzer.py" class="tool-button">Launch Meta Tags Analyzer</a>
+                </li>
+                <li>
+                    <strong>Mobile Support Test (<code>mobile_support_test.py</code>):</strong> Tests a website's mobile compatibility, ensuring it is responsive and user-friendly on mobile devices.
+                    <a href="python:mobile_support_test.py" class="tool-button">Launch Mobile Support Test</a>
+                </li>
+                <li>
+                    <strong>Reports Page (<code>reports_page.py</code>):</strong> A centralized page to view and manage all reports generated by other tools in the toolkit.
+                    <a href="python:reports_page.py" class="tool-button">Launch Reports Page</a>
+                </li>
+                <li>
+                    <strong>Robots.txt Analyzer (<code>robots_txt.py</code>):</strong> Analyzes the robots.txt file of a website to ensure it is correctly configured for search engine crawling.
+                    <a href="python:robots_txt.py" class="tool-button">Launch Robots.txt Analyzer</a>
+                </li>
+                <li>
+                    <strong>Sitemap Generator (<code>site_map.py</code>):</strong> Generates a sitemap for a website, helping search engines index its pages more effectively.
+                    <a href="python:site_map.py" class="tool-button">Launch Sitemap Generator</a>
+                </li>
+                <li>
+                    <strong>Top Referrers (<code>top_referrers.py</code>):</strong> Identifies the top referring domains sending traffic to a website, useful for traffic analysis.
+                    <a href="python:top_referrers.py" class="tool-button">Launch Top Referrers</a>
+                </li>
+                <li>
+                    <strong>Web Scraping Page (<code>web_scraping_page.py</code>):</strong> A general-purpose web scraping tool to extract data from websites for further analysis.
+                    <a href="python:web_scraping_page.py" class="tool-button">Launch Web Scraping Page</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tool-section">
+            <h2>Tools Requiring API Keys</h2>
+            <p>
+                The following tools require API keys to function. Below are detailed instructions on how to obtain these keys for free from Google.
+            </p>
+
+            <div class="tool-section">
+                <h3>🚀 Page Speed Analyzer (<code>pagespeed_analyzer.py</code>)</h3>
+                <p>
+                    The Page Speed Analyzer uses Google's PageSpeed Insights API to evaluate the loading speed of a website. It provides detailed metrics such as performance score, load time, page size, and the number of requests, along with actionable recommendations to improve speed.
+                </p>
+                <div class="api-instructions">
+                    <h4>How to Get the PageSpeed Insights API Key</h4>
+                    <ol>
+                        <li>Go to the <a href="https://console.cloud.google.com/" target="_blank">Google Cloud Console</a>.</li>
+                        <li>Create a new project or select an existing one.</li>
+                        <li>Navigate to <strong>APIs & Services > Library</strong>.</li>
+                        <li>Search for "PageSpeed Insights API" and enable it.</li>
+                        <li>Go to <strong>APIs & Services > Credentials</strong>, click <strong>Create Credentials</strong>, and select <strong>API Key</strong>.</li>
+                        <li>Copy the API key and replace the placeholder in <code>pagespeed_analyzer.py</code> (line 18: <code>self.api_key = "Enter page speed Insights Api from google here"</code>).</li>
+                    </ol>
+                    <p class="note">
+                        <strong>Free Usage Limits:</strong> Google provides a free tier with 25,000 requests per day for the PageSpeed Insights API. Check the <a href="https://cloud.google.com/pricing" target="_blank">Google Cloud Pricing</a> for more details.
+                    </p>
+                </div>
+                <a href="python:pagespeed_analyzer.py" class="tool-button">Launch Page Speed Analyzer</a>
+            </div>
+
+            <div class="tool-section">
+                <h3>🌐 Google SERP Analyzer (<code>google_serp.py</code>)</h3>
+                <p>
+                    The Google SERP Analyzer fetches search engine results for a given query using Google's Custom Search API. It helps you analyze search rankings and extract useful data from search results.
+                </p>
+                <div class="api-instructions">
+                    <h4>How to Get the Google Custom Search API Key</h4>
+                    <ol>
+                        <li>Go to the <a href="https://console.cloud.google.com/" target="_blank">Google Cloud Console</a>.</li>
+                        <li>Create a new project or select an existing one.</li>
+                        <li>Navigate to <strong>APIs & Services > Library</strong>.</li>
+                        <li>Search for "Custom Search API" and enable it.</li>
+                        <li>Go to <strong>APIs & Services > Credentials</strong>, click <strong>Create Credentials</strong>, and select <strong>API Key</strong>.</li>
+                        <li>You also need a <strong>Custom Search Engine ID</strong>:
+                            <ul>
+                                <li>Go to <a href="https://cse.google.com/cse/all" target="_blank">Google Custom Search</a>.</li>
+                                <li>Create a new search engine, enable "Search the entire web", and save it.</li>
+                                <li>Copy the <strong>Search Engine ID</strong> from the settings.</li>
+                            </ul>
+                        </li>
+                        <li>Replace the placeholders in <code>google_serp.py</code> with your API key and Search Engine ID.</li>
+                    </ol>
+                    <p class="note">
+                        <strong>Free Usage Limits:</strong> The free tier allows 100 search queries per day. Additional queries are charged at $5 per 1,000 queries, up to 10,000 queries per day. See <a href="https://developers.google.com/custom-search/v1/overview#pricing" target="_blank">Custom Search Pricing</a> for details.
+                    </p>
+                </div>
+                <a href="python:google_serp.py" class="tool-button">Launch Google SERP Analyzer</a>
+            </div>
+
+            <div class="tool-section">
+                <h3>🔑 Keyword Extractor (<code>keyword_extractor.py</code>)</h3>
+                <p>
+                    The Keyword Extractor analyzes a webpage and extracts key terms using Google's Gemini API for natural language processing. This tool is useful for SEO and content analysis.
+                </p>
+                <div class="api-instructions">
+                    <h4>How to Get the Google Gemini API Key</h4>
+                    <ol>
+                        <li>Go to <a href="https://aistudio.google.com/" target="_blank">Google AI Studio</a>.</li>
+                        <li>Sign in with your Google account.</li>
+                        <li>Create a new project or select an existing one.</li>
+                        <li>Navigate to the API section and generate an API key for the Gemini API.</li>
+                        <li>Copy the API key and replace the placeholder in <code>keyword_extractor.py</code>.</li>
+                    </ol>
+                    <p class="note">
+                        <strong>Free Usage Limits:</strong> Google offers a free tier for the Gemini API with limited requests per day (exact limits may vary; check the <a href="https://aistudio.google.com/" target="_blank">Google AI Studio documentation</a>). For higher usage, you may need to upgrade to a paid plan.
+                    </p>
+                </div>
+                <a href="python:keyword_extractor.py" class="tool-button">Launch Keyword Extractor</a>
+            </div>
+        </div>
+
+        <div class="tool-section">
+            <h2>Additional Information</h2>
+            <p>
+                For more details on setup, installation, and usage, please refer to the <a href="README.md">README.md</a> file included in this toolkit.
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // JavaScript to handle launching Python scripts
+        document.querySelectorAll('.tool-button').forEach(button => {
+            button.addEventListener('click', (e) => {
+                e.preventDefault();
+                const script = button.getAttribute('href').replace('python:', '');
+                alert(`Please run the following command in your terminal to launch the tool:\n\npython ${script}`);
+            });
+        });
+    </script>
+</body>
+</html>
